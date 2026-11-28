@@ -24,7 +24,7 @@ evals/                           Three test cases in the claude plugin eval form
 **Claude Code:** copy the folder to `~/.claude/skills/crazy-writing-skills/` for all projects, or `.claude/skills/crazy-writing-skills/` inside one project.
 
 ```bash
-git clone https://github.com/<owner>/crazy-writing-skills ~/.claude/skills/crazy-writing-skills
+git clone https://github.com/iloveass7/crazy-writing-skills ~/.claude/skills/crazy-writing-skills
 ```
 
 Then ask Claude to review or rewrite some text, or type `/crazy-writing-skills`.
